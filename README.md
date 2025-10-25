@@ -1,4 +1,4 @@
-# 🌦️ Weather App
+# 🌦️ SkyCast
 
 A simple and interactive **Weather Application** built with **HTML, CSS, and JavaScript**.  
 It fetches live weather data from the [OpenWeatherMap API](https://openweathermap.org/) and shows current weather, forecast, and local time for any city.
@@ -26,7 +26,7 @@ It fetches live weather data from the [OpenWeatherMap API](https://openweatherma
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
-```bash
-git clone https://github.com/YOUR-USERNAME/weather-app.git
-cd weather-app
+```bash                 
+git clone https://github.com/YOUR-USERNAME/skycast.git
+cd SkyCast
 # SkyCast
